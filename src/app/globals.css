@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-barlow-condensed), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #0c0908;
+    color: #f3ece2;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.bg-barber-grid {
+  background-image:
+    linear-gradient(to right, rgba(243, 236, 226, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(243, 236, 226, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-pinstripe {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(212, 149, 72, 0.06),
+    rgba(212, 149, 72, 0.06) 1px,
+    transparent 1px,
+    transparent 14px
+  );
+}
